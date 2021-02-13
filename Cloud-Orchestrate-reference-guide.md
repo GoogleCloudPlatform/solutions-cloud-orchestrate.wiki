@@ -1,4 +1,4 @@
-# Cloud Orchestrate reference guide
+# Introduction
 
 Virtual workstations are the central component to a cloud-native production environment. But creating, assigning, and managing the environment to run these high-powered, graphics workstations can be challenging if you don't have the right tools in place.  
 This tutorial will help you plan, deploy, and manage an entire cloud-based infrastructure for creating and managing a virtual production environment.  
