@@ -23,7 +23,7 @@ This solution is aimed at content creators, game developers, visual effects arti
 
 This tutorial will deploy an architecture similar to the following diagram:
 
-![Diagram of Cloud Orchestrate deployment](./docs/images/cloud-orchestrate-diagram.png)
+![Diagram of Cloud Orchestrate deployment](./images/cloud-orchestrate-diagram.png)
 
 There are a few minor components not shown such as Cloud DNS, Firewall Rules, and Cloud Routers that all get created automatically as part of the overall deployment.
 
