@@ -1,7 +1,12 @@
 # Table of contents
-* [Introduction][Introduction.md]
-* [Deploying core infrastructure][Deploying-core-infrastructure.md]
-* [Deploying the environment][Deploying-the-environment.md]
-* [The Cloud Orchestrate workflow][The-Cloud-Orchestrate-workflow.md]
-* [Next steps][Next-steps.md]
+* [Introduction][intro]
+* [Deploying core infrastructure][core]
+* [Deploying the environment][env]
+* [The Cloud Orchestrate workflow][orch]
+* [Next steps][next]
 
+[intro]: https://github.com/GoogleCloudPlatform/solutions-cloud-orchestrate/wiki/Introduction
+[core]: https://github.com/GoogleCloudPlatform/solutions-cloud-orchestrate/wiki/Deploying-core-infrastructure
+[env]: https://github.com/GoogleCloudPlatform/solutions-cloud-orchestrate/wiki/Deploying-the-environment
+[orch]: https://github.com/GoogleCloudPlatform/solutions-cloud-orchestrate/wiki/The-Cloud-Orchestrate-workflow
+[next]: https://github.com/GoogleCloudPlatform/solutions-cloud-orchestrate/wiki/Next-steps
