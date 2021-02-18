@@ -1,7 +1,7 @@
 <ul>
   <li>Top level page
     <ul>
-      <li>Sub-page</li>
+      <li>[1. Introduction]("./1. Introduction.md")</li>
       <li>Sub-page two</li>
     </ul>
 </li>
