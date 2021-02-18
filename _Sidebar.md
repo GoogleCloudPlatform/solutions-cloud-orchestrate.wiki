@@ -1,8 +1,7 @@
-<ul>
-  <li>Top level page
-    <ul>
-      <li>[1. Introduction]("./1. Introduction.md")</li>
-      <li>Sub-page two</li>
-    </ul>
-</li>
-</ul>
+# Table of contents
+* [Introduction][Introduction.md]
+* [Deploying core infrastructure][Deploying-core-infrastructure.md]
+* [Deploying the environment][Deploying-the-environment.md]
+* [The Cloud Orchestrate workflow][The-Cloud-Orchestrate-workflow.md]
+* [Next steps][Next-steps.md]
+
