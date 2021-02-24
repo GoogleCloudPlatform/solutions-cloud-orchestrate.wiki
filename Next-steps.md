@@ -17,3 +17,5 @@ Some of the functionality in Cloud Orchestrate is available in the Cloud Access 
 +   [Teradici Cloud Access Manager key concepts](https://www.teradici.com/web-help/review/cam_cac_v2/overview/key_concepts/)
 +   [Installing and Configuring Cloud Access Manager Idle Shutdown](https://www.teradici.com/web-help/pcoip_cloud_access_manager/CACv2/reference/install_configure_cam_idle_shutdown/#configuring-on-windows) 
 +   [add stuff about AD GPO]
+
+---

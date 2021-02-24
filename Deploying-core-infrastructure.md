@@ -96,3 +96,13 @@ Once the deployment is complete, you can check your CAM Connectors status in the
 ![The CAM dashboard](images/cam-dashboard.png)
 
 Congratulations! Your virtual studio core infrastructure is now in place.
+
+---
+
+### Next step: [The Cloud Orchestrate worfklow][orch]
+
+[home]: https://github.com/GoogleCloudPlatform/solutions-cloud-orchestrate/wiki/
+[env]: https://github.com/GoogleCloudPlatform/solutions-cloud-orchestrate/wiki/Deploying-the-environment
+[core]: https://github.com/GoogleCloudPlatform/solutions-cloud-orchestrate/wiki/Deploying-core-infrastructure
+[orch]: https://github.com/GoogleCloudPlatform/solutions-cloud-orchestrate/wiki/The-Cloud-Orchestrate-workflow
+[next]: https://github.com/GoogleCloudPlatform/solutions-cloud-orchestrate/wiki/Next-steps

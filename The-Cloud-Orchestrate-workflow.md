@@ -350,3 +350,13 @@ You can add users in bulk with a CSV file populated with user information. There
 1.  On [line 22](https://github.com/GoogleCloudPlatform/solutions-cloud-orchestrate/blob/bootstrap/scripts/add_users.ps1#L22) of the script, change the path to point at the CSV file you created earlier.
 1.  Save the file and select **File > Run.**
 1.  Open **Active Directory Users and Computers **to confirm the new users were added.
+
+---
+
+### Next step: [Next steps][next]
+
+[home]: https://github.com/GoogleCloudPlatform/solutions-cloud-orchestrate/wiki/
+[env]: https://github.com/GoogleCloudPlatform/solutions-cloud-orchestrate/wiki/Deploying-the-environment
+[core]: https://github.com/GoogleCloudPlatform/solutions-cloud-orchestrate/wiki/Deploying-core-infrastructure
+[orch]: https://github.com/GoogleCloudPlatform/solutions-cloud-orchestrate/wiki/The-Cloud-Orchestrate-workflow
+[next]: https://github.com/GoogleCloudPlatform/solutions-cloud-orchestrate/wiki/Next-steps

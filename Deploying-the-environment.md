@@ -276,3 +276,13 @@ Save the credentials you just generated to a configuration file.
     ```
 
 1.  Using the editor if your choice, **paste** the contents of the `CAM Service Account JSON` file into this file. Ensure the contents are identical to the JSON file, with no extra line breaks or spaces.
+
+---
+
+### Next step: [Deploying the core infrastructure][core]
+
+[home]: https://github.com/GoogleCloudPlatform/solutions-cloud-orchestrate/wiki/
+[env]: https://github.com/GoogleCloudPlatform/solutions-cloud-orchestrate/wiki/Deploying-the-environment
+[core]: https://github.com/GoogleCloudPlatform/solutions-cloud-orchestrate/wiki/Deploying-core-infrastructure
+[orch]: https://github.com/GoogleCloudPlatform/solutions-cloud-orchestrate/wiki/The-Cloud-Orchestrate-workflow
+[next]: https://github.com/GoogleCloudPlatform/solutions-cloud-orchestrate/wiki/Next-steps
