@@ -55,7 +55,7 @@ You can create as many custom images as you like, installing different software 
     gcloud compute reset-windows-password win19-sandbox --zone=$ZONE
     ```
 
-1.  RDP into the sandbox instance using the password provided in the output of the previous command.
+1.  RDP into the sandbox instance using the username and password provided in the output of the previous command.
 1.  Open a PowerShell with Administrator privileges.
 1.  Set the Administrator password:
   
@@ -108,6 +108,8 @@ You can now use Internet Explorer to install Google Chrome.
 Install an NVIDIA graphics driver on your sandbox instance. A graphics driver allows the Windows desktop and applications to use the GPU attached to the instance.  
 
 Follow the documentation for [installing GRID® drivers for virtual workstations](https://cloud.google.com/solutions/creating-a-virtual-gpu-accelerated-windows-workstation?hl=en#installing_the_nvidia_driver).
+
+> **Tip:** You can get a full list of GRID drivers available for download from [this page](https://cloud.google.com/compute/docs/gpus/grid-drivers-table).
 
 ### Installing other software
 
@@ -242,11 +244,11 @@ For example:
       --name=workstation01 \
       --zone=us-west2-b
 
-The above command will create a workstation called **workstation01**, based on the **vfx** template using the **regular** configuration in **us-west2-b** (Oregon).  
+The above command will create a workstation called **workstation01**, based on the **vfx** template using the **regular** configuration in **us-west2-b** (Los Angeles).  
 
 The command is asynchronous and the command will complete in a few seconds. The workstation itself will take a few minutes to provision. You can view the progress with the command:
 
-    gcloud compute instances tail-serial-port-output workstation01 --zone=us-west2-b
+    gcloud compute instances tail-serial-port-output [NAME] --zone=us-west2-b
 
 ## Assigning a workstation to a user
 

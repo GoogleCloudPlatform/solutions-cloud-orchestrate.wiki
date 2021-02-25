@@ -4,6 +4,7 @@
 
 In a shell with Cloud SDK access (either Cloud Shell or a local terminal) set some project variables:
 
+    gcloud config set project [PROJECT-ID]
     export PROJECT=[PROJECT-ID]
     export ZONE=[ZONE]
 
@@ -231,6 +232,8 @@ In the [Service Accounts](https://console.cloud.google.com/iam-admin/serviceacco
 ![image](images/service-account-key.png)
 
 The key will be downloaded to your local workstation.
+
+> **Note:** Refresh the page if you don't see the service account.
 
 ## Creating a CAM deployment
 
