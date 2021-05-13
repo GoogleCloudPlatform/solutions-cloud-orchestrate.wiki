@@ -275,7 +275,7 @@ Save the credentials you just generated to a configuration file.
 1.  Use your editor of choice to create the configuration file:  
   
     ```
-    touch $HOME/.config/teradici/$PROJECT-deploymentcam.json
+    touch $HOME/.config/teradici/$PROJECT-cam.json
     ```
 
 1.  Using the editor if your choice, **paste** the contents of the `CAM Service Account JSON` file into this file. Ensure the contents are identical to the JSON file, with no extra line breaks or spaces.
