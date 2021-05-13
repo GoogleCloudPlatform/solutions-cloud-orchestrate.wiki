@@ -105,28 +105,28 @@ Complete the deployment by running a number of commands:
 1.  Install Python libraries:  
   
     ```
-    pip3 install --upgrade pip  
-    pip3 install google google-cloud google-cloud-pubsub \  
-    google-cloud-error-reporting google-api-python-client \  
-    grpcio grpcio-tools requests oauth2client setuptools_scm  
+    pip3 install --upgrade pip
+    pip3 install google google-cloud google-cloud-pubsub \
+    google-cloud-error-reporting google-api-python-client \
+    grpcio grpcio-tools requests oauth2client setuptools_scm
     ```
 
 1.  Your environment should already have a number of custom environment variables present (set by the file `/etc/profile.d/orchestrate.sh`). Set up the orchestrate environment by running each of these commands one at a time:  
   
     ```
-    $ORCHESTRATE_HOME/scripts/set_project.py $PROJECT  
-    $ORCHESTRATE_HOME/project/enable_apis.sh  
-    $ORCHESTRATE_HOME/project/create_buckets.sh  
+    $ORCHESTRATE_HOME/scripts/set_project.py $PROJECT
+    $ORCHESTRATE_HOME/project/enable_apis.sh
+    $ORCHESTRATE_HOME/project/create_buckets.sh
     $ORCHESTRATE_HOME/scripts/deploy.sh
-    $ORCHESTRATE_HOME/project/create_roles.sh  
-    $ORCHESTRATE_HOME/project/create_service_accounts.sh  
-    $ORCHESTRATE_HOME/project/create_topics.sh  
+    $ORCHESTRATE_HOME/project/create_roles.sh
+    $ORCHESTRATE_HOME/project/create_service_accounts.sh
+    $ORCHESTRATE_HOME/project/create_topics.sh
     ```
 
 1.  Create the GKE cluster:  
   
     ```
-    $ORCHESTRATE_HOME/api/bin/create_cluster.sh  
+    $ORCHESTRATE_HOME/api/bin/create_cluster.sh
     ```
   
     > **Note:** The cluster can take 5-10 minutes to deploy. Ensure both the Cluster and Workload are fully deployed before proceeding to the next step (the Workload will take time to complete even after the command is finished running).  
@@ -142,9 +142,9 @@ Complete the deployment by running a number of commands:
 1.  Deploy Cloud Functions to manage instance creation (this can take a few minutes to complete):  
   
     ```
-    $ORCHESTRATE_HOME/services/deploy.sh \  
-    $ORCHESTRATE_HOME/services/image_provisioning_start  
-    $ORCHESTRATE_HOME/services/deploy.sh \  
+    $ORCHESTRATE_HOME/services/deploy.sh \
+    $ORCHESTRATE_HOME/services/image_provisioning_start
+    $ORCHESTRATE_HOME/services/deploy.sh \
     $ORCHESTRATE_HOME/services/image_provisioning_end
     ```
 
@@ -168,7 +168,7 @@ Define two variables to use in the Orchestrate configuration file:
 1.  SSH onto your instance (if not already):  
   
     ```
-    gcloud compute ssh orchestrate-cmd  
+    gcloud compute ssh orchestrate-cmd
     ```
 
 1.  Define variables to capture configuration information:
