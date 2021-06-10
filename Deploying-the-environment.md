@@ -196,7 +196,7 @@ Define two variables to use in the Orchestrate configuration file:
 
     ```
     sudo mkdir -p /etc/skel/.config/orchestrate
-    sudo cp -r $HOME/.config/orchestrate /etc/skel/.config/orchestrate
+    sudo cp -r $HOME/.config/orchestrate /etc/skel/.config
     ```
 
 ## Activating Python commands
