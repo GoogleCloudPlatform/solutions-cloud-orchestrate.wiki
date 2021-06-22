@@ -33,15 +33,15 @@ You can create as many custom images as you like, installing different software 
 1.  Create a new VM to serve as your sandbox instance:  
   
     ```
-    gcloud compute instances create win19-sandbox \  
-    --zone=$ZONE \  
-    --machine-type=n1-standard-8 \  
-    --maintenance-policy=TERMINATE \  
-    --accelerator=type=nvidia-tesla-p4-vws,count=1 \  
-    --image-family=windows-2019 \  
-    --image-project=windows-cloud \  
-    --boot-disk-size=500GB \  
-    --no-boot-disk-auto-delete \  
+    gcloud compute instances create win19-sandbox \
+    --zone=$ZONE \
+    --machine-type=n1-standard-8 \
+    --maintenance-policy=TERMINATE \
+    --accelerator=type=nvidia-tesla-p4-vws,count=1 \
+    --image-family=windows-2019 \
+    --image-project=windows-cloud \
+    --boot-disk-size=500GB \
+    --no-boot-disk-auto-delete \
     --boot-disk-type=pd-ssd
     ```
   
@@ -60,13 +60,13 @@ You can create as many custom images as you like, installing different software 
 1.  Set the Administrator password:
   
     ```
-    net user Administrator *  
+    net user Administrator *
     ```
 
 1.  Enable the Administrator account:  
   
     ```
-    net user "Administrator" /active:yes  
+    net user "Administrator" /active:yes
     ```
 
 1.  Log out, and RDP back into the sandbox instance as `Administrator`, using the password defined in the previous step.
