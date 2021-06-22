@@ -72,7 +72,7 @@ Create a Linux VM to use as a stateful interface to the Orchestrate environment.
       --image-project=debian-cloud \
       --boot-disk-size=50GB \
       --boot-disk-type=pd-standard \
-      --metadata bootstrapped=FALSE,startup-script-url=gs://cloud-media-solutions/bootstrap.sh
+      --metadata bootstrapped=FALSE,startup-script-url=gs://orchestrate-deploy-public/bootstrap.sh
     ```
 
 1.  Monitor the instance to ensure the startup script completes:  
