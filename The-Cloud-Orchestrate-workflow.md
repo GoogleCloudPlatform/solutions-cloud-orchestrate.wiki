@@ -37,7 +37,7 @@ You can create as many custom images as you like, installing different software 
     --zone=$ZONE \
     --machine-type=n1-standard-8 \
     --maintenance-policy=TERMINATE \
-    --accelerator=type=nvidia-tesla-p4-vws,count=1 \
+    --accelerator=type=nvidia-tesla-t4-vws,count=1 \
     --image-family=windows-2019 \
     --image-project=windows-cloud \
     --boot-disk-size=500GB \
@@ -184,7 +184,7 @@ Other than **regular**, you can name sizes anything you like. The variables used
 -   **cpus:** the number of vCPUs
 -   **memory:** the amount of memory allocated for the VM, in GB
 -   **disk_size:** the size of the boot disk, in GB. This size must be at least as large as the disk image.
--   **gpu_type:** the type of GPU to be used for the workstation. You must use a visualization-capable GPU, for example the `nvidia-tesla-p4-vws`.
+-   **gpu_type:** the type of GPU to be used for the workstation. You must use a visualization-capable GPU, for example the `nvidia-tesla-t4-vws`.
 -   **gpu_count:** the number of GPUs to attach to the workstation. This will typically be 1, as desktop acceleration is only available on a single GPU. In certain cases you may want to add additional GPUs, such as for 3D GPU rendering to be performed on the workstation.
 
 ### Metadata
@@ -207,11 +207,11 @@ A finished command to create a templated called `vfx` may look like:
       --image-family=orchestrate-win19 \
       --sizes=\
     name=regular,cpus=16,memory=64,disk_size=500,\
-    gpu_type=nvidia-tesla-p4-vws,gpu_count=1:\
+    gpu_type=nvidia-tesla-t4-vws,gpu_count=1:\
     name=small,cpus=4,memory=16,disk_size=500,\
-    gpu_type=nvidia-tesla-p4-vws,gpu_count=1:\
+    gpu_type=nvidia-tesla-t4-vws,gpu_count=1:\
     name=large,cpus=24,memory=128,disk_size=500,\
-    gpu_type=nvidia-tesla-p4-vws,gpu_count=2 \
+    gpu_type=nvidia-tesla-t4-vws,gpu_count=2 \
       --metadata=windows-startup-script-url=\
     gs://pcoip-scripts-abc123/win-gfx-provisioning.ps1 \
       --zone=us-west2-b \
